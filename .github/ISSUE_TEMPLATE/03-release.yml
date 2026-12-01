@@ -62,6 +62,12 @@
         "options": [
           "不涉及",
           "待补充",
+          "release iOS 1.0.0 (build 2026120103)（平台未注明）",
+          "release Android 1.0.0 (build 2026120103)（平台未注明）",
+          "release iOS 1.0.0 (build 2026120102)（平台未注明）",
+          "release Android 1.0.0 (build 2026120102)（平台未注明）",
+          "release iOS 1.0.0 (build 2026120101)（平台未注明）",
+          "release Android 1.0.0 (build 2026120101)（平台未注明）",
           "release iOS 1.0.0 (build 2026113007)（平台未注明）",
           "release Android 1.0.0 (build 2026113007)（平台未注明）",
           "release iOS 1.0.0 (build 2026113006)（平台未注明）",
@@ -228,6 +234,12 @@
         "options": [
           "不涉及",
           "待补充",
+          "release iOS 1.0.0 (build 2026120103)（平台未注明）",
+          "release Android 1.0.0 (build 2026120103)（平台未注明）",
+          "release iOS 1.0.0 (build 2026120102)（平台未注明）",
+          "release Android 1.0.0 (build 2026120102)（平台未注明）",
+          "release iOS 1.0.0 (build 2026120101)（平台未注明）",
+          "release Android 1.0.0 (build 2026120101)（平台未注明）",
           "release iOS 1.0.0 (build 2026113007)（平台未注明）",
           "release Android 1.0.0 (build 2026113007)（平台未注明）",
           "release iOS 1.0.0 (build 2026113006)（平台未注明）",
@@ -394,6 +406,7 @@
         "options": [
           "不涉及",
           "待补充",
+          "v0.8.22-build152",
           "v0.8.22-build151",
           "v0.8.22-build150",
           "v0.8.22-build149",
