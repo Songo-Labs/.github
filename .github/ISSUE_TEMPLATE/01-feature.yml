@@ -28,16 +28,10 @@ body:
     validations:
       required: true
   - type: textarea
-    id: scope
-    attributes:
-      label: 交付的范围和边界（选填）
-      description: 列出本次涉及的功能、页面或组件。容易产生误解时，再说明哪些内容留到后续。
-      placeholder: 本次涉及的功能、页面或组件。
-  - type: textarea
     id: logic
     attributes:
       label: 需求逻辑详情
-      description: 按实际使用顺序描述：什么情况下触发、系统怎么响应、最后是什么结果。涉及多种情况时用列表或表格。
+      description: 按实际使用顺序描述触发条件、系统响应和结果。影响交付的范围边界、依赖和待确认项可写在这里。
       placeholder: "1. 当……时，……\n2. ……"
     validations:
       required: true
@@ -55,9 +49,3 @@ body:
       placeholder: "- [ ] 在……条件下，执行……，结果应为……"
     validations:
       required: true
-  - type: textarea
-    id: dependencies
-    attributes:
-      label: 依赖与待确认项（选填）
-      description: 写清依赖谁、依赖什么，以及仍需决定的问题；没有则留空。
-      placeholder: "依赖：\n待确认："
